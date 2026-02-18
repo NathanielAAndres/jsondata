@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "grade8-json-db-4f603",
+  "private_key_id": "ff8e79b18f8a2bde56be52d168985afceba9803b",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQDG26wuGAXn5d4M\ndyg49jtZRWW+lXXweq2euvJWHJMUE953v40bkqTZNciVUqilwZNJ5spfSCsSkzZ2\nOFSVkEFZKmU7Gr4NUe/8rLP/HgUtIpltIAsj/c/B0OvAdEn61CLZQ9FEix/IhKpP\nsBdEbpOT+DvAVw6JABFe/VzDzSiZkw6XsnrTBoDgLChcFQ5d4bFO6ktMKWCKoLfK\nARGA15EtqakXdradZtgCpitEXv6UtQbgmFswYTqh8inY4se2585UVsUXEbH3x7UP\nJ6cduvpequE+ZiRlC/T9qaXXMpAKu8DX1LsE8xN/ekPM0EPlbuAB3HYp4Yl7ABD0\nLBq184krAgMBAAECggEABEh09V9guS+ncyS8x64Gu5PEbvawmD8ZRgjCZc9/7Ulq\nFg67rCG5QlEhyGZJ0rMKX4qndQOMo2aZlLG4oWQKSKToTLgMR7BBd0Ts/V3Hhjdv\nYIjG9482MSXYLJnOx+yF8c8cwzaKFBKMg8tq3w6LAkVT/wpyboQO27ksXpc//IVO\ns3P9kBmegDLBUKJM0UUHJVOQpDlIBvCqKJDq+ctLUxq3wzTY9La1tQj9h3zJPy9H\nbZna0m9UTkFt1eeQuAVAXae+ri/Ty0ij5Wu1aitTqp5D9CdMfHHBqJRRUh+KYgGJ\nOUEv3NukRswoG7UqQSqMpPP76Tdcbt9xgvaaeFNNcQKBgQDiGeInCiz94V2WE05+\nxV4Shy8vp3UgynbW4igEkQOr7VJTc96ZHL6K2iaeWvpq/oMjCs3mVsqat5FfhmNB\nWKWxqDn7GNCeLYyUc56OqVMFp9vdvZg45X2j2iiDxHNIvTJ4IgRkGR2vzRabEzUF\nBcPOD0eetN8ny3VX2YliJNaCWQKBgQDhJ4qqQtcHTpN4S6X3Q6HMnev7g8a4CRw9\n99wZ8rrhCmtsgRt5VacnRFWaYLAjFPhaaveSW/4pxq52Y+soM4c9VZU8EMKKNyJM\nNKjpwGTaZMeW7GveY01OD4Jv7ePWmEFj5ybxbt3OfRKoNJ5vPLWS77bMIHp9cOmB\nYqG8TlCPIwKBgCDxnocLr4SKasVsKLrF7TAL7G8oGiPd/DTRHP2VV5CccqtgLaXn\nj0fSA2B9ZxFh5h+b+mY+bSTf7Fmbzih+Tx40ocYZVoRFpL8YnZixyTwAukNz1ZMs\ntQLDzbVtUVLe5lSkuDkRg8bSviF4SfhiX6ZNiaTxO7ajqYRUWPUo4ux5AoGAYGCB\nrbHgw2LyIxsWlsofdyveOJJGvL5BlZEEaSMKtYu1QgPd08lDPL62edeLbejrCiEh\nikfQeuduBIVuwo2UBUAeGlD+RRWmm8Iqz6woP4fGG6dl4RLWo2RmLC1DSrdvvijS\n9aPEVEAbfV7QtsLg4l2z/JqmdA2iFl026BkJyMsCgYByyMmRKsjUHcrWUfbvtZse\nnssUp+gJz7w0IoiKHFzpf6t48EmkAF7wxWohiKLG3hjErlo8q2UerGIlbuNtl408\nBpvbtjCYo4E0/ETK/klqTGnA5uh7abAX0t8UYJZ1hPuo//PUunCt3O+cb+K96kOs\nStGdjrrKBTip5VEk8JoWBQ==\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@grade8-json-db-4f603.iam.gserviceaccount.com",
+  "client_id": "116100091514524037526",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40grade8-json-db-4f603.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
